@@ -6,6 +6,7 @@ import Product from "./routes/Home/Product"
 import Computer from "./routes/Home/Product/Computer"
 import Electronic from "./routes/Home/Product/Electronic"
 import Book from "./routes/Home/Product/Book"
+import NotFound from "./routes/NotFound"
 
 function App() {
   
@@ -22,6 +23,7 @@ function App() {
             <Route path="books" element={<Book />} />
           </Route>
           <Route path="about" element={<About />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>
