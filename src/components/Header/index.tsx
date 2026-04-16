@@ -19,7 +19,9 @@ export default function Header() {
                         </NavLink>
                     </nav>
                     <div>
-                        <img src={homeIcon} alt="Home" />
+                        <NavLink to="/home">
+                            <img src={homeIcon} alt="Home" />
+                        </NavLink>
                     </div>
                 </div>
             </div>
