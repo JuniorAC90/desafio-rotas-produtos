@@ -1,0 +1,18 @@
+header {
+    background-color: var(--prd-color-bg-secondary);
+    color: var(--prd-color-font-secondary);
+    height: 70px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.prd-menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.prd-nav-item {
+    margin-right: 20px;
+}

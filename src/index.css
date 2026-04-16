@@ -4,13 +4,6 @@
   --prd-color-bg-primary: #e8e8e8;
   --prd-color-bg-secondary: #2D28FF;
   --prd-color-bg-tertiary: #C7C7C7;
-  --prd-color-bg-quaternary: #0caf1d;
-
-  --prd-color-card-bg: ##FFFFFF;
-  --prd-color-card-border: #d9d9d9;
-
-  --prd-color-btn-primary: #3483fa;
-  --prd-color-btn-inverse: #fff;
 
   --prd-color-font-primary: #000000;
   --prd-color-font-secondary: #FFFFFF;
@@ -32,4 +25,14 @@ a:hover {
 html,
 body {
   background-color: var(--prd-color-bg-primary);
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.active {
+  font-weight: 700;
 }
