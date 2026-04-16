@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap");
+
+:root {
+  --prd-color-bg-primary: #e8e8e8;
+  --prd-color-bg-secondary: #2D28FF;
+  --prd-color-bg-tertiary: #C7C7C7;
+  --prd-color-bg-quaternary: #0caf1d;
+
+  --prd-color-card-bg: ##FFFFFF;
+  --prd-color-card-border: #d9d9d9;
+
+  --prd-color-btn-primary: #3483fa;
+  --prd-color-btn-inverse: #fff;
+
+  --prd-color-font-primary: #000000;
+  --prd-color-font-secondary: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans";
+}
+
+a,
+a:hover {
+  text-decoration: none;
+  color: unset;
+}
+
+html,
+body {
+  background-color: var(--prd-color-bg-primary);
+}
